@@ -289,7 +289,9 @@ Respond ONLY with this JSON format:
         "anthropic-version": "2023-06-01",
       },
       body: JSON.stringify({
-        model: "claude-haiku-4-5-20251001",
+        model: "claude-haiku-5-5",
+        output_config: { effort: "low" },
+        thinking: { type: "disabled" },
         max_tokens: 1000,
         system: systemPrompt,
         messages: [{ role: "user", content: text }],
@@ -302,7 +304,7 @@ Respond ONLY with this JSON format:
       return res.status(response.status).json({ error: data.error?.message || "API request failed" });
     }
  
-    const content = data.content?.[0]?.text || "";
+    const content = data.content?.find(b => b.type === 'text')?.text || "";
     const cleaned = content.replace(/```json|```/g, "").trim();
     const parsed = JSON.parse(cleaned);
 
