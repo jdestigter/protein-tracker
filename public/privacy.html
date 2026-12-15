@@ -93,12 +93,12 @@
         </a>
 
         <h1>Privacy Policy</h1>
-        <p class="updated">Last updated: March 25, 2026</p>
+        <p class="updated">Last updated: December 15, 2026</p>
 
         <p>DailyP ("we", "our", or "the app") is committed to protecting your privacy. This policy explains what data DailyP collects, how it is processed, and your rights.</p>
 
         <h2>Overview</h2>
-        <p>DailyP is designed with privacy as a core principle. We do not require an account, we do not collect personal information, and all food log data is stored locally on your device. The only data transmitted from your device is the text of your food descriptions, which is sent to a third-party AI service solely to estimate protein content.</p>
+        <p>DailyP is designed with privacy as a core principle. We do not require an account, we do not collect personal information, and all food log data is stored locally on your device. Two things leave your device: the text of your food descriptions, sent to a third-party AI service solely to estimate protein content, and anonymous usage counts, described below.</p>
 
         <h2>Data We Collect and Process</h2>
 
@@ -106,7 +106,9 @@
 
         <p><strong>Voice data:</strong> When you use voice input, speech-to-text conversion is performed entirely on-device by Apple's built-in speech recognition framework. Raw audio is never transmitted to DailyP's servers or any third party. Only the resulting text transcription is sent for protein estimation as described above.</p>
 
-        <p><strong>Local data (never transmitted):</strong> Your daily protein goal, food log entries (food name, portion, protein amount), and historical tracking data are stored locally on your device using on-device storage. This data never leaves your device and is never transmitted to DailyP, Anthropic, or any other service.</p>
+        <p><strong>Local data (never transmitted):</strong> Your daily protein goal, food log entries (food name, portion, protein amount), and historical tracking data are stored locally on your device using on-device storage. These records never leave your device. The anonymous usage counts below are worked out from them on your phone.</p>
+
+        <p><strong>Anonymous usage counts:</strong> For the first 28 days after a new install, the app adds to weekly totals such as how many people finished setup, logged a first food, or logged on three days in a week. We receive the week of install and which totals to increase. We do not receive or store who you are, a device identifier, what you ate, or your protein numbers.</p>
 
         <p><strong>Onboarding inputs (never transmitted):</strong> During initial setup, you may enter your weight, activity level, and fitness goal to calculate a suggested daily protein target. This information is stored locally on your device and is never transmitted to any server.</p>
 
@@ -118,7 +120,7 @@
             <li>Health or medical data (protein estimates are for general wellness only)</li>
             <li>Device identifiers, advertising IDs, or fingerprints</li>
             <li>Contacts, photos, or browsing history</li>
-            <li>Usage analytics or behavioral data</li>
+            <li>Usage data tied to you or your device</li>
         </ul>
 
         <h2>Third-Party Services</h2>
@@ -126,14 +128,15 @@
         <ul>
             <li><strong>Anthropic Claude API</strong> (anthropic.com) — processes food description text to estimate protein content. Data sent to Anthropic consists solely of food descriptions (e.g., "two scrambled eggs and toast"). No personally identifiable information is included. Anthropic does not use API data to train models.</li>
             <li><strong>Vercel</strong> (vercel.com) — hosts the backend server that relays food descriptions to the Anthropic API. Vercel does not log or store the content of API requests made by DailyP.</li>
+            <li><strong>Upstash</strong> (upstash.com) — stores the anonymous weekly totals.</li>
         </ul>
-        <p>DailyP does not use any other third-party services, SDKs, analytics tools, crash reporting tools, or advertising networks.</p>
+        <p>DailyP does not use any other third-party services, SDKs, crash reporting tools, or advertising networks.</p>
 
         <h2>Analytics and Advertising</h2>
-        <p>DailyP does not include any analytics, tracking, crash reporting, or advertising SDKs. We do not track how you use the app. We do not show ads. We have no way to know who our users are.</p>
+        <p>DailyP does not include any analytics, tracking, crash reporting, or advertising SDKs. We count a few anonymous milestones, described above, and cannot connect them to you. We do not show ads. We have no way to know who our users are.</p>
 
         <h2>Data Retention</h2>
-        <p>All food log data is stored locally on your device. If you delete the app or use the "Reset Account" feature in Settings, all data is permanently deleted. We have no ability to recover your data because we never had access to it. Food description text sent for protein estimation is processed in real time and is not stored by our server.</p>
+        <p>All food log data is stored locally on your device. If you delete the app or use the "Reset Account" feature in Settings, all data is permanently deleted. We have no ability to recover your data because we never had access to it. Food description text sent for protein estimation is processed in real time and is not stored by our server. Anonymous weekly totals are kept indefinitely and cannot be traced back to you, so they cannot be deleted individually.</p>
 
         <h2>Children's Privacy</h2>
         <p>DailyP is not directed at children under 13. We do not knowingly collect any information from children.</p>
